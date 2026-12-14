@@ -81,6 +81,19 @@ This creates `pages/km/man1/scp.md` and opens it in `$VISUAL` / `$EDITOR`.
 `/manl` tells you when `/manl-local` would be cheaper. Recommendations per language live in
 `scripts/models.tsv`. See [docs/local-models.md](docs/local-models.md) for setup and models.
 
+## License
+
+Everything except `pages/` is licensed under either of
+
+- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE))
+- MIT License ([LICENSE-MIT](LICENSE-MIT))
+
+at your option.
+
+Pages in `pages/` are translations of upstream man pages and stay under the
+license of the page they translate. [pages/LICENSE](pages/LICENSE) keeps the
+upstream notice for each page.
+
 ## Available pages
 
 | Language | Pages |
