@@ -5,6 +5,7 @@ edition = "2024"
 description = "Localized man pages: read manual pages in your language, falling back to the system man"
 authors = ["HORKimhab"]
 readme = "README.md"
+license = "MIT OR Apache-2.0"
 keywords = ["man", "manpage", "i18n", "khmer", "cli"]
 categories = ["command-line-utilities"]
 
