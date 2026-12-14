@@ -1,0 +1,11 @@
+[package]
+name = "manl"
+version = "0.1.0"
+edition = "2024"
+description = "Localized man pages: read manual pages in your language, falling back to the system man"
+authors = ["HORKimhab"]
+readme = "README.md"
+keywords = ["man", "manpage", "i18n", "khmer", "cli"]
+categories = ["command-line-utilities"]
+
+[dependencies]
